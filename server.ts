@@ -130,13 +130,9 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-<<<<<<< HEAD
     console.log(`\n  ✨ Study Whiteboard Server is ready!`);
     console.log(`  ➜ Local:   http://localhost:${PORT}`);
     console.log(`  ➜ Network: http://127.0.0.1:${PORT}\n`);
-=======
-    console.log(`Study Whiteboard Server running at http://0.0.0.0:${PORT}`);
->>>>>>> 2ef04d159cc06983972a413b5a453b7e8cbf0809
   });
 }
 
